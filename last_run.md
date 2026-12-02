@@ -1,4 +1,4 @@
-# Vigia INPI Pattrono — 25/11/2026 01:45 (BRT)
+# Vigia INPI Pattrono — 02/12/2026 14:13 (BRT)
 
 **FALHA na verificação:** `URLError: <urlopen error timed out>`
 
