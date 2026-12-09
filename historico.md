@@ -20,3 +20,4 @@
 - 18/11/2026 00:17 | RPI 2906 | movimento=False | erro=URLError: <urlopen error timed out>
 - 25/11/2026 01:45 | RPI 2906 | movimento=False | erro=URLError: <urlopen error timed out>
 - 02/12/2026 14:13 | RPI 2906 | movimento=False | erro=URLError: <urlopen error timed out>
+- 09/12/2026 03:22 | RPI 2918 | movimento=True | erro=None

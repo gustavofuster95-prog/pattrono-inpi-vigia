@@ -1,18 +1,24 @@
 {
-  "verificado_em": "02/12/2026 14:13",
-  "erro": "URLError: <urlopen error timed out>",
-  "movimento": false,
-  "rpi": 2906,
-  "rpi_hits": {},
+  "verificado_em": "09/12/2026 03:22",
+  "erro": null,
+  "movimento": true,
+  "rpi": 2918,
+  "rpi_hits": {
+    "944976310": false,
+    "944976891": false
+  },
   "pepi": {
     "944976310": {
-      "texto": "RESULTADO DA PESQUISA N do Processo: 944976310 AVISO: O pedido de registro de marca n 944976310 consta em nosso banco de dados. Por favor, acesse regularmente a Revista da Propriedade Industrial (RPI), a fim de acompanhar as publica es relativas ao pedido em quest o. O INPI disponibiliza",
-      "hash": "55df029d39a0913567d37852e5e6450ebdb6976c"
+      "texto": "RESULTADO DA PESQUISA N do Processo: \"944976310\" Foram encontrados 1 processos que satisfazem pesquisa. Mostrando p gina 1 de 1 . N mero Prioridade Marca Situa o Titular Classe 944976310 26/08/2026 PATTRONO Aguardando exame de m rito COSTVISION GEST O ESTRAT GICA LTDA NCL(13) 35 P ginas de Resultados: 1 Rua Mayrink Veiga, 9 - Centro - RJ - CEP: 20090-910",
+      "hash": "ad510b6064ea918ad174c3b1ae895c5d1dafb43f"
     },
     "944976891": {
-      "texto": "RESULTADO DA PESQUISA N do Processo: 944976891 AVISO: O pedido de registro de marca n 944976891 consta em nosso banco de dados. Por favor, acesse regularmente a Revista da Propriedade Industrial (RPI), a fim de acompanhar as publica es relativas ao pedido em quest o. O INPI disponibiliza",
-      "hash": "80f89a8f14e183572bbc372bb2f0eed9cb6cc0e4"
+      "texto": "RESULTADO DA PESQUISA N do Processo: \"944976891\" Foram encontrados 1 processos que satisfazem pesquisa. Mostrando p gina 1 de 1 . N mero Prioridade Marca Situa o Titular Classe 944976891 26/08/2026 COSTVISION Aguardando exame de m rito COSTVISION GEST O ESTRAT GICA LTDA NCL(13) 42 P ginas de Resultados: 1 Rua Mayrink Veiga, 9 - Centro - RJ - CEP: 20090-910",
+      "hash": "d430880c472154945cf5de5f5a1b63b18a728604"
     }
   },
-  "mudancas": []
+  "mudancas": [
+    "pePI mudou para 944976310 (PATTRONO (nominativa, NCL 35))",
+    "pePI mudou para 944976891 (COSTVISION (nominativa, NCL 42))"
+  ]
 }
